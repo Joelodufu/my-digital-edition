@@ -1,0 +1,21 @@
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+  <annotation xmlns="">
+    <dc:identifier>urn:uuid:e934f887-5dad-4aa3-bc78-864c49c22bb6</dc:identifier>
+    <dc:date>2025-10-21T08:53:45-00:00</dc:date>
+    <dc:creator>creator id</dc:creator>
+    <dc:title>Page 12, Tuesday, October 21, 2025 9:53:45 AM</dc:title>
+    <target>
+      <fragment start="#pdfloc(f6a6,11)" end="#pdfloc(f6a6,11)">
+        <text />
+      </fragment>
+    </target>
+    <content>
+      <dc:date />
+      <text />
+    </content>
+  </annotation>
+  <publication>
+    <dc:identifier />
+    <dc:title />
+  </publication>
+</annotationSet>

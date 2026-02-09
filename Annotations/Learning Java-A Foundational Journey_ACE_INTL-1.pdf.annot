@@ -1,0 +1,96 @@
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+  <annotation xmlns="">
+    <dc:identifier>urn:uuid:7fe36a63-32c9-4fc2-b5c6-35ebdf33e411</dc:identifier>
+    <dc:date>2025-09-29T06:54:26-00:00</dc:date>
+    <dc:creator>creator id</dc:creator>
+    <dc:title>Page 153, Monday, September 29, 2025 7:54:26 AM</dc:title>
+    <target>
+      <fragment start="#pdfloc(16a1,152)" end="#pdfloc(16a1,152)">
+        <text />
+      </fragment>
+    </target>
+    <content>
+      <dc:date />
+      <text />
+    </content>
+  </annotation>
+  <annotation xmlns="">
+    <dc:identifier>urn:uuid:7253dbd3-9beb-4c9c-9b3b-940aa4ec2fa1</dc:identifier>
+    <dc:date>2025-09-29T06:54:01-00:00</dc:date>
+    <dc:creator>creator id</dc:creator>
+    <dc:title>Page 158, Monday, September 29, 2025 7:54:01 AM</dc:title>
+    <target>
+      <fragment start="#pdfloc(16a1,157)" end="#pdfloc(16a1,157)">
+        <text />
+      </fragment>
+    </target>
+    <content>
+      <dc:date />
+      <text />
+    </content>
+  </annotation>
+  <annotation xmlns="">
+    <dc:identifier>urn:uuid:9efc44ff-5bb5-4e6e-ad5a-3d8ab04406d9</dc:identifier>
+    <dc:date>2025-09-29T06:54:11-00:00</dc:date>
+    <dc:creator>creator id</dc:creator>
+    <dc:title>Page 159, Monday, September 29, 2025 7:54:11 AM</dc:title>
+    <target>
+      <fragment start="#pdfloc(16a1,158)" end="#pdfloc(16a1,158)">
+        <text />
+      </fragment>
+    </target>
+    <content>
+      <dc:date />
+      <text />
+    </content>
+  </annotation>
+  <annotation xmlns="">
+    <dc:identifier>urn:uuid:aa931153-c1a1-45a9-a7d5-b6ef826f6e0e</dc:identifier>
+    <dc:date>2025-09-29T06:56:01-00:00</dc:date>
+    <dc:creator>creator id</dc:creator>
+    <dc:title>Page 160, Monday, September 29, 2025 7:56:01 AM</dc:title>
+    <target>
+      <fragment start="#pdfloc(16a1,159)" end="#pdfloc(16a1,159)">
+        <text />
+      </fragment>
+    </target>
+    <content>
+      <dc:date />
+      <text />
+    </content>
+  </annotation>
+  <annotation xmlns="">
+    <dc:identifier>urn:uuid:81cbc57e-340d-4fe0-bfd4-db8b293fa4eb</dc:identifier>
+    <dc:date>2025-09-29T07:06:24-00:00</dc:date>
+    <dc:creator>creator id</dc:creator>
+    <dc:title>Page 181, Monday, September 29, 2025 8:06:24 AM</dc:title>
+    <target>
+      <fragment start="#pdfloc(16a1,180)" end="#pdfloc(16a1,180)">
+        <text />
+      </fragment>
+    </target>
+    <content>
+      <dc:date />
+      <text />
+    </content>
+  </annotation>
+  <annotation xmlns="">
+    <dc:identifier>urn:uuid:a5faa1a5-486e-4f35-89a9-8aa33c74b15b</dc:identifier>
+    <dc:date>2025-09-29T07:06:44-00:00</dc:date>
+    <dc:creator>creator id</dc:creator>
+    <dc:title>Page 184, Monday, September 29, 2025 8:06:44 AM</dc:title>
+    <target>
+      <fragment start="#pdfloc(16a1,183)" end="#pdfloc(16a1,183)">
+        <text />
+      </fragment>
+    </target>
+    <content>
+      <dc:date />
+      <text />
+    </content>
+  </annotation>
+  <publication>
+    <dc:identifier />
+    <dc:title />
+  </publication>
+</annotationSet>
